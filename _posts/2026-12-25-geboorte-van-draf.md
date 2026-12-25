@@ -26,7 +26,7 @@ De naïviteit die ik ook als Software Engineer had in het verleden t.a.v. data v
 
 Tja, naming things, ook een leuk onderdeel van een nieuw project waar je energie van kan krijgen, dus ik ging op zoek naar een leuke naam. Al snel ging ik op zoek naar vertalingen van "hardlopen" in andere talen. In het Afrikaans wordt het woord draf gebruikt en dit woord vond ik het leukste: lekker kort, in West-Brabant is "d'raf" liggen, ook iets wat mij overkomt na een hardloopwedstrijd. Ik vond Draf dus kort, grappig, en [Draf.run](https://draf.run) was ook nog vrij.
 
-## ... en Draf?
+## Waar staat Draf nu?
 
 Ik zal niet zeggen dat Draf het niveau van en feature parity met Polar en Strava heeft. Hartslaganalyse, running index en hardwareondersteuning zitten er voorlopig nog niet in. Voorlopig werkt het ook alleen op Android, en alleen via een APK. De Google Play Store verwacht dat je veel bètatesters meeneemt voor je [publiek wordt toegelaten](https://support.google.com/googleplay/android-developer/answer/14151465): ongetwijfeld heeft dit met de hoeveelheid AI-gegenereerde apps te maken.
 
@@ -38,7 +38,7 @@ Ik zal niet zeggen dat Draf het niveau van en feature parity met Polar en Strava
 * Een website met informatie over hoe je een APK installeert 
 * Een [open-source codebase](https://github.com/dev-marc/draf) en je bent vrij om mee te testen en issues aan te dragen
 
-<p style="border: 1px solid #6cb6ff; border-left-width: 6px; border-radius: 4px; padding: 15px 20px; font-size: 1.2em"><strong>Probeer het zelf zonder account of persoonlijke gegevens te delen: <a href="https://draf.run">draf.run</a></strong></p>
+<a class="draf-button" href="https://draf.run">Probeer het zelf zonder account of persoonlijke gegevens te delen: draf.run</a>
 
 <div class="image-row">
   <figure style="flex-basis: 200px">

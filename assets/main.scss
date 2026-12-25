@@ -143,3 +143,25 @@ table {
     font-size: $small-font-size;
   }
 }
+
+// Oproep in de stijl van de knoppen op draf.run.
+.draf-button,
+.draf-button:visited {
+  display: block;
+  margin-bottom: $spacing-unit / 2;
+  padding: 16px 32px;
+  background-color: #c8ff00;
+  border: 2px solid #c8ff00;
+  color: #0b0b0c;
+  font-weight: 800;
+  letter-spacing: .04em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.draf-button:hover {
+  background-color: #fff;
+  border-color: #fff;
+  color: #0b0b0c;
+  text-decoration: none;
+}

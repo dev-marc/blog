@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Geboorte van Draf: the privacy-first run tracking app"
+title: "Draf: the privacy-first run tracking app"
 date: 2026-12-25
 tags: [running, ai, privacy, claude]
 description: "Hoe ik in de kerstvakantie met AI-agents Draf bouwde, een privacy-first hardloopapp, en wat ik daarvan leerde."

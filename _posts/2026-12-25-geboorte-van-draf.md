@@ -8,7 +8,7 @@ description: "Hoe ik in de kerstvakantie met AI-agents Draf bouwde, een privacy-
 
 Kerstvakantie, een takenlijst voor werk waar nog best wat op staat, maar ik kies ervoor om dit deels naast mij neer te leggen en aan iets te werken waar ik zelf tijd in wil steken. En vanuit de behoefte om iets te leren ontstond de behoefte om iets te maken. 
 
-Eén van mijn favoriete podcasts ([.NET Rocks!](https://www.dotnetrocks.com/)) had al een aantal keer aandacht besteed aan [Squad](https://github.com/bradygaster/squad). Een set aan instructies die AI-coding tools zich laat gedragen alsof ze een dedicated ontwikkelteam zijn. Je kunt zelf kiezen welke rollen je in je team wilt: tester, UX designer, front-end developer etc. Ik wilde eens proberen hoe dit zou werken, de "Hello World" was duidelijk maar leert mij vaak niets over de werking bij een echt project.
+Eén van mijn favoriete podcasts ([.NET Rocks!](https://www.dotnetrocks.com/)) had al een aantal keer aandacht besteed aan [Squad](https://github.com/bradygaster/squad), een AI-agent dispatch tool. Ik wilde eens proberen hoe dit zou werken, de "Hello World" was duidelijk maar leert mij vaak niets over de werking bij een echt project. Maar wat voor project dan? Als er één ding is wat zeker is, is dat we met AI coding agents dingen kunnen maken buiten onze comfort zone.
 
 ## Waarom niet mijn eigen Strava?
 
@@ -16,7 +16,7 @@ Ik hou van hardlopen en maak hiervoor gebruik van verschillende platformen. Pola
 
 ## Wat is het grootste pijnpunt van Strava?
 
-Dit is geen aanklacht tegen Strava. Strava is geweldig, ze waren de eerste, het platform is door alle jaren heen vrijwel foutloos (onlangs ervoer ik pas de eerste echte bug), en zelfs voor cheapskates zoals ik die op het Free-abonnement blijven, biedt Strava voldoende functies. 
+Dit is geen aanklacht tegen Strava. Strava is geweldig, ik was meteen fan van de eenvoud, het platform is door alle jaren heen vrijwel foutloos (onlangs ervoer ik pas de eerste echte bug), en zelfs voor cheapskates zoals ik die op het Free-abonnement blijven, biedt Strava voldoende functies. 
 
 Met alle AI-coding power die we nu hebben, wilde ik aanvankelijk mijn eigen Strava realiseren als leerproject, maar gaandeweg realiseerde ik mij dat ik misschien wel het grootste pijnpunt van Strava zou kunnen aanpakken. 
 

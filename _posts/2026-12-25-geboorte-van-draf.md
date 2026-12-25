@@ -6,12 +6,7 @@ tags: [running, ai, privacy, claude]
 description: "Hoe ik in de kerstvakantie met AI-agents Draf bouwde, een privacy-first hardloopapp, en wat ik daarvan leerde."
 ---
 
-
-# Geboorte van Draf: the privacy-first run tracking app
-
-Kerstvakantie, een takenlijst voor werk waar nog best wat op staat, maar ik kies ervoor om dit deels naast mij neer te leggen en aan iets te werken waar ik zelf tijd in wil steken. En vanuit de behoefte om iets te leren ontstond de behoefte om iets te maken. Echte projecten werken het beste ...
-
-## Het startte met Squad ...
+Kerstvakantie, een takenlijst voor werk waar nog best wat op staat, maar ik kies ervoor om dit deels naast mij neer te leggen en aan iets te werken waar ik zelf tijd in wil steken. En vanuit de behoefte om iets te leren ontstond de behoefte om iets te maken. 
 
 Eén van mijn favoriete podcasts ([.NET Rocks!](https://www.dotnetrocks.com/)) had al een aantal keer aandacht besteed aan [Squad](https://github.com/bradygaster/squad). Een set aan instructies die AI-coding tools zich laat gedragen alsof ze een dedicated ontwikkelteam zijn. Je kunt zelf kiezen welke rollen je in je team wilt: tester, UX designer, front-end developer etc. Ik wilde eens proberen hoe dit zou werken, de "Hello World" was duidelijk maar leert mij vaak niets over de werking bij een echt project.
 

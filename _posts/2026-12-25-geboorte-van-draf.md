@@ -33,17 +33,9 @@ De naïviteit die ik ook als Software Engineer had in het verleden t.a.v. data v
 
 Tja, naming things, ook een leuk onderdeel van een nieuw project waar je energie van kan krijgen, dus ik ging op zoek naar een leuke naam. Al snel ging ik op zoek naar vertalingen van "hardlopen" in andere talen. In het Afrikaans wordt het woord draf gebruikt en dit woord vond ik het leukste: lekker kort, in West-Brabant is "d'raf" liggen, ook iets wat mij overkomt na een hardloopwedstrijd. Ik vond Draf dus kort, grappig, en [Draf.run](https://draf.run) was ook nog vrij.
 
-## Eerste stappen: Ontwikkelen met Squad kon mij nog niet enthousiasmeren
+## Gepersonaliseerde AI-Native SDLC
 
-Ik maakte een repo en startte met Squad om de eerste stappen te zetten. Hoewel het er indrukwekkend uitziet, had ik in het begin niet het gevoel dat al deze AI-agents in andere rollen veel toevoegden, behalve dan dat ze veel tokens consumeren in onderlinge 'Design Reviews' nadat ik weer eens een halfbakken prompt had gegeven. 
-
-![Squad team activity: een bord met de kolommen Queued, In progress en Done waarop AI-agents in verschillende rollen input leveren voor het ontwerp van Draf]({{ "/assets/images/geboorte-van-draf/squad-team-activity.png" | relative_url }})
-
-Het was ook lastig grip te krijgen op wat er allemaal gebeurde. Langlopende agents die maar niet leken af te ronden, vertraagden het proces enorm. Als je nog in een creatieve fase van een nieuw project zit, heb je meer aan kortere iteraties. Daarnaast miste ik toch wel het idee van een intent waarover nagedacht is (voor zover mogelijk) als startpunt voor iedere wijziging.
-
-Omdat het tokengebruik zo snel ging en ik de werkwijze niet echt goed geadopteerd kreeg, besloot ik maar om terug te vallen op de AI-Native SDLC die ik in [mijn vorige project]({{ "/2026/10/24/software-engineering-met-agentic-ai-is-geweldig-voor-seniors/" | relative_url }}) heb toegepast.
-
-## My personal AI-Native SDLC
+Ik maakte een repo en startte met Squad om de eerste stappen te zetten. Hoewel het er indrukwekkend uitziet, had ik in het begin niet het gevoel dat al deze AI-agents in andere rollen veel toevoegden, behalve dan dat ze veel tokens consumeren in onderlinge 'Design Reviews' nadat ik weer eens een halfbakken prompt had gegeven. De vorige AI-augmented software engineering proces werkte fijner ...
 
 Bij het [vorige project]({{ "/2026/10/24/software-engineering-met-agentic-ai-is-geweldig-voor-seniors/" | relative_url }}) merkte ik dat ik niet altijd aandacht besteedde aan de specs en de plannen. Wanneer de prompt goed was samengevat door de AI, keek ik niet meer naar deze stappen. Ze voelden dan ook al snel overbodig. Omdat ik het creatieve proces wilde versnellen, besloot ik een aantal aanpassingen te doen:
 

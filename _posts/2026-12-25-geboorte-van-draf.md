@@ -78,21 +78,21 @@ Ik zal niet zeggen dat Draf het niveau van en feature parity met Polar en Strava
 * Een website met informatie over hoe je een APK installeert 
 * Een [open-source codebase](https://github.com/dev-marc/draf) en je bent vrij om mee te testen en issues aan te dragen
 
-<figure style="max-width: 300px; margin: 0 auto 15px">
-  <img src="{{ '/assets/images/geboorte-van-draf/app-activity.webp' | relative_url }}" alt="Het activiteitenscherm van de Draf-app: een run van 22,09 km met tijd, tempo en de route op de kaart">
-  <figcaption><em>Een run in de Draf-app</em></figcaption>
-</figure>
+<p style="border: 1px solid #6cb6ff; border-left-width: 6px; border-radius: 4px; padding: 15px 20px; font-size: 1.2em"><strong>Probeer het zelf zonder account of persoonlijke gegevens te delen: <a href="https://draf.run">draf.run</a></strong></p>
 
 <div class="image-row">
-  <figure>
+  <figure style="flex-basis: 200px">
+    <img src="{{ '/assets/images/geboorte-van-draf/app-activity.webp' | relative_url }}" alt="Het activiteitenscherm van de Draf-app: een run van 22,09 km met tijd, tempo en de route op de kaart">
+    <figcaption>Een run in de Draf-app</figcaption>
+  </figure>
+  <figure style="flex-basis: 200px">
     <img src="{{ '/assets/images/geboorte-van-draf/website-home.png' | relative_url }}" alt="De homepage van draf.run met de tekst Your run stays yours">
     <figcaption>De homepage van draf.run</figcaption>
   </figure>
-  <figure>
+  <figure style="flex-basis: 200px">
     <img src="{{ '/assets/images/geboorte-van-draf/website-install.png' | relative_url }}" alt="De pagina Install Draf op draf.run met uitleg over het installeren van de APK">
     <figcaption>De uitleg om de APK te installeren</figcaption>
   </figure>
 </div>
 
 
-<p style="border: 1px solid #6cb6ff; border-left-width: 6px; border-radius: 4px; padding: 15px 20px; font-size: 1.2em"><strong>Probeer het zelf zonder account of persoonlijke gegevens te delen: <a href="https://draf.run">draf.run</a></strong></p>

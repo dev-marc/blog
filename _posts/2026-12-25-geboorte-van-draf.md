@@ -30,7 +30,7 @@ Tja, naming things, ook een leuk onderdeel van een nieuw project waar je energie
 
 ## Gepersonaliseerde AI-Native SDLC
 
-Ik maakte een repo en startte met Squad om de eerste stappen te zetten. Hoewel het er indrukwekkend uitziet, had ik in het begin niet het gevoel dat al deze AI-agents in andere rollen veel toevoegden, behalve dan dat ze veel tokens consumeren in onderlinge 'Design Reviews' nadat ik weer eens een halfbakken prompt had gegeven. De vorige AI-augmented software engineering proces werkte fijner ...
+Ik maakte een repo en startte met Squad om de eerste stappen te zetten. Hoewel het er indrukwekkend uitziet, had ik in het begin niet het gevoel dat al deze AI-agents in andere rollen veel toevoegden, behalve dan dat ze veel tokens consumeren in onderlinge 'Design Reviews' nadat ik weer eens een halfbakken prompt had gegeven. Het vorige AI-augmented software engineering proces werkte fijner ...
 
 Bij het [vorige project]({{ "/2026/10/24/software-engineering-met-agentic-ai-is-geweldig-voor-seniors/" | relative_url }}) merkte ik dat ik niet altijd aandacht besteedde aan de specs en de plannen. Wanneer de prompt goed was samengevat door de AI, keek ik niet meer naar deze stappen. Ze voelden dan ook al snel overbodig. Omdat ik het creatieve proces wilde versnellen, besloot ik een aantal aanpassingen te doen:
 

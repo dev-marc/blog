@@ -3,10 +3,8 @@ layout: post
 title: "Developing Draf: Squad vs custom AI-Native SDLC"
 date: 2026-12-25
 tags: [ai, claude, squad, sdlc]
-description: "Wat ik leerde van het bouwen van Draf met AI-agents: van Squad naar een gepersonaliseerde AI-Native SDLC."
+description: "Wat ik leerde van het realiseren van Draf met AI-agents: van Squad naar een custom AI-Native SDLC."
 ---
-
-## Het startte met Squad ...
 
 Eén van mijn favoriete podcasts ([.NET Rocks!](https://www.dotnetrocks.com/)) had al een aantal keer aandacht besteed aan [Squad](https://github.com/bradygaster/squad), een AI-agent dispatch tool. Een set aan instructies die AI-coding tools zich laat gedragen alsof ze een dedicated ontwikkelteam zijn. Je kunt zelf kiezen welke rollen je in je team wilt: tester, UX designer, front-end developer etc. Ik wilde eens proberen hoe dit zou werken, de "Hello World" was duidelijk maar leert mij vaak niets over de werking bij een echt project. Maar wat voor project dan? Als er één ding is wat zeker is, is dat we met AI coding agents dingen kunnen maken buiten onze comfort zone. Het werd [Draf: the privacy-first run tracking app]({{ "/2026/12/25/draf/" | relative_url }}).
 

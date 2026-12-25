@@ -20,7 +20,7 @@ Het was ook lastig grip te krijgen op wat er allemaal gebeurde. Langlopende agen
 
 Omdat het tokengebruik zo snel ging en ik de werkwijze niet echt goed geadopteerd kreeg, besloot ik maar om terug te vallen op de AI-Native SDLC die ik in [mijn vorige project]({{ "/2026/10/24/software-engineering-met-agentic-ai-is-geweldig-voor-seniors/" | relative_url }}) heb toegepast.
 
-## Gepersonaliseerde AI-Native SDLC
+## Custom AI-Native SDLC
 
 Bij het [vorige project]({{ "/2026/10/24/software-engineering-met-agentic-ai-is-geweldig-voor-seniors/" | relative_url }}) merkte ik dat ik niet altijd aandacht besteedde aan de specs en de plannen. Wanneer de prompt goed was samengevat door de AI, keek ik niet meer naar deze stappen. Ze voelden dan ook al snel overbodig. Omdat ik het creatieve proces wilde versnellen, besloot ik een aantal aanpassingen te doen:
 

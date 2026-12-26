@@ -29,6 +29,20 @@ Bij het [vorige project]({{ "/2026/10/24/software-engineering-met-agentic-ai-is-
 * Er zijn twee subagents: reviewer en tester
 * Als je privacy-first zegt te zijn, moet de security echt wel op orde zijn.
 
+![Diagram van de werkwijze: Intent, Agent grill, bij een visuele wijziging eerst Agent mockup, Approval, Agent build, daarna Agent review en Agent test naast elkaar, en tot slot PR review. Intent, Approval en PR review doet een mens, de rest doet Claude]({{ "/assets/images/draf-maken-met-ai/ai-native-sdlc.png" | relative_url }})
+
+1. **Intent**: ik beschrijf een wijziging (bv. een nieuwe feature)
+2. **Agent grill**: Claude Code stelt één vraag tegelijk en legt de antwoorden vast in `intent.md`.
+3. **Agent mockup**: alleen bij een visuele wijziging maakt Claude Code HTML-mockups.
+4. **Approval**: ik keur de  intent goed, samen met eventuele mockups, voordat er iets wordt gebouwd.
+5. **Agent build**: Claude Code schrijft `plan.md`, de code en de tests.
+6. **Agent review en agent test**: aparte agents controleren het werk. De tester doet alleen mee bij nieuwe features en risicovolle wijzigingen. Afgekeurd werk gaat terug naar de build, maximaal twee keer; daarna beslist de eigenaar.
+7. **PR review**: de eigenaar leest de pull request met het bijbehorende QA-rapport en merget deze of vraagt om aanpassingen. Gewijzigde code wordt opnieuw gecontroleerd.
+
+De volledige uitleg staat in de [beschrijving van de development workflow](https://github.com/dev-marc/draf/blob/main/.docs/designs/development-workflow.md). Bekijk ook [deze pull request](https://github.com/dev-marc/draf/pull/14), waarin de bewijslast voor de belangrijkste wijzigingen (relevante snippets, nieuwe dependencies, handmatige teststappen ) worden aangeleverd in een behapbaar formaat die ik kon beoordelen. Enkel de diff was vaak te groot.
+
+Dit proces heeft een aantal keer in parallel gedraaid op verschillende branches. Zodra de builder/tester/reviewer agents aan de slag gaan kan het even duren voor alle wijzigingen goed zijn gebouwd, gereviewd en getest. Het tokenverbruik is hiermee ook hoger dan bij de eerdere AI Native SDLC (waarbij de builder zijn eigen werk goedkeurde). Wel vraag ik me af of de hoeveelheid markdown files die een agent iedere keer consumeert niet gaat leiden tot exponentieel verbruik van tokens bij toekomstige ontwikkelingen. Ik heb het token verbruik per intent niet bijgehouden. Misschien moet ik dat eens gaan doen in de toekomst. 
+
 ## Bevindingen
 
 Het blijft nog steeds moeilijk om te bevatten hoe snel software development nu gaat en hoe anders het is. Een paar dagen lekker "engineeren" geeft je nu niet alleen een paar schermen, API-endpoints en databasetabellen, maar een 'compleet' product: app, platform, release pipelines.

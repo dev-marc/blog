@@ -68,15 +68,13 @@ De workflows zijn een resultaat van je werkwijze. Als je onvoldoende nadenkt hoe
 
 Wanneer een build workflow ook verantwoordelijk wordt voor het plaatsen van nieuwe screenshots op de Google Play Store heb je al een pijnpunt te pakken. Deze stappen zijn namelijk alleen nodig wanneer je daadwerkelijk een update in de app store wilt plaatsen. Het is dus inefficiënt, kost tijd, en het hoort niet bij een build workflow, maar bij een release workflow. AI lijkt vooral veel aan elkaar te knopen in één workflow.
 
-Voor de eerste releasemodus waren testen, bouwen, signeren, uitgeven op GitHub, publiceren naar de closed test van Google Play en het plaatsen van screenshots in één workflow samengevoegd:
+Voor de eerste releasemodus waren testen, bouwen, signeren, uitgeven op GitHub, publiceren naar de closed test van Google Play en het plaatsen van screenshots in één workflow samengevoegd: te veel verantwoordelijkheden dus
 
 ![Eerste release workflow: open pull requests en pushes naar main voeren tests uit, waarna de app wordt gebouwd, gecontroleerd en als release naar GitHub, Google Play en de projectwebsite gepubliceerd wordt.]({{ "/assets/images/refactoring-draf-delivery-pipeline/first-release-workflow.svg" | relative_url }})
 
-Daarnaast werkte ik met [environments binnen GitHub](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets#using-secrets-in-an-environment) om geen generieke repository secrets te hebben. Om eerlijk te zijn heb ik in het begin de namen aangehouden die Claude mij als suggestie gaf. Hetzelfde gold voor de workflows. Het resultaat: veel cryptische namen.
+Daarnaast werkte ik met [environments binnen GitHub](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets#using-secrets-in-an-environment) om geen generieke repository secrets te hebben. Om eerlijk te zijn heb ik in het begin de namen aangehouden die Claude mij als suggestie gaf. Hetzelfde gold voor de workflows. Het resultaat: veel cryptische namen die de lading van de workflow of environment niet dekte. 
 
-De workflownamen waren niet altijd even duidelijk. De oude workflow `publish-android-app.yml` bouwde en signeerde de app, maakte een GitHub-release, stuurde hem naar de closed test en publiceerde de Project Website.
-
-## Opschonen begint bij je (team's) werkwijze
+## Structuur aanbrengen begint bij je (team's) werkwijze
 
 Maar hoe doorloopt een versie van feature naar telefoon/horloge nu het proces? Aanvankelijk werkte ik feature-per-branch maar kwam er met de Google Play Store integratie achter dat dat niet handig was. Iedere geopende PR betekende een versie terwijl het fijner is om een aantal wijzigingen/features te consolideren binnen een versie zodat je meer controle hebt over de versie die naar de Google Play Store gaat. 
 

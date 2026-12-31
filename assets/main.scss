@@ -144,6 +144,19 @@ table {
   }
 }
 
+.image-row-small {
+  justify-content: center;
+
+  figure {
+    flex: 0 1 220px;
+  }
+
+  img {
+    height: 220px;
+    object-fit: contain;
+  }
+}
+
 // Oproep in de stijl van de knoppen op draf.run.
 .draf-button,
 .draf-button:visited {

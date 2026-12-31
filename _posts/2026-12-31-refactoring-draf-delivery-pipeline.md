@@ -12,10 +12,10 @@ De features kwamen er in razendtempo in, tot op het punt dat ik zelfs een Wear O
 
 De gedeelde social image designs die het wel gehaald hebben, en een mijlpaal: mijn eerste Wear OS app.
 
-<div class="image-row">
+<div class="image-row image-row-small">
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/wear-os-alpha-test.png' | relative_url }}" alt="Wear OS-scherm van Draf met een lokale hardlooproute en sessiestatistieken">
-    <figcaption>Alpha test op Wear OS</figcaption>
+    <figcaption>Primeur: Draf op Wear OS</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/mtb-route-rucphen.png' | relative_url }}" alt="MTB-route rond Rucphen in de Draf-app">

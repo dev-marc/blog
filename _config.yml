@@ -2,7 +2,7 @@ title: Marc Mathijssen
 author: Marc Mathijssen
 description: >-
   Software Engineering
-url: "https://www.marcmathijssen.nl"
+url: "https://dev-marc.github.io/blog/"
 baseurl: ""  # wordt in de GitHub-workflow automatisch gezet
 
 theme: minima

@@ -136,4 +136,4 @@ Wait a few minutes and visit your website using https and youâ€™ll see that itâ€
 
 ---
 
-*Originally published at* [*marcmathijssen.nl*](https://marcmathijssen.nl/add-ssl-azure-web-app-letsencrypt/) *on June 30, 2018.*
+*Originally published at* [*https://dev-marc.github.io/blog/*](https://dev-marc.github.io/blog/) *on June 30, 2018.*

@@ -2,7 +2,7 @@
 layout: post
 title: "(Re)designing Draf Delivery Pipeline"
 date: 2026-12-31
-tags: [ci, cd, claude, github actions]
+tags: [ci, cd, claude, github actions, google play store]
 description: "Optimaliseren en ontwerpen van de delivery pipeline van Draf."
 ---
 

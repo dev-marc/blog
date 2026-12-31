@@ -15,15 +15,15 @@ _Draf genereert op de telefoon "Social Images". De gebruiker kan instellen welk 
 <div class="image-row image-row-small">
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/wear-os-alpha-test.png' | relative_url }}" alt="Wear OS-scherm van Draf met een lokale hardlooproute en sessiestatistieken">
-    <figcaption>Primeur: Draf op Wear OS</figcaption>
+    <figcaption>Social Image Style: Foto</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/mtb-route-rucphen.png' | relative_url }}" alt="MTB-route rond Rucphen in de Draf-app">
-    <figcaption>MTB-route in Rucphen</figcaption>
+    <figcaption>Social Image Style: Kaart</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/draf-testrun-2.png' | relative_url }}" alt="Draf-testrun met een contourkaart en sessiestatistieken">
-    <figcaption>Draf-testrun #2</figcaption>
+    <figcaption>Social Image Style: Echo</figcaption>
   </figure>
 </div>
 
@@ -36,7 +36,7 @@ Toch waren er twee aandachtspunten waarbij ik uit de vibe-coding-vibe wilde stap
 ### Bad Vibe #1 - Inconsistente opmaak
 Hier moest ik hard op sturen. Waarschijnlijk ook omdat AI braaf uitvoert wat je vraagt, maar bepaalde consistentie in de opmaak niet bewust meeneemt. Ik ga nog experimenteren met een UX-rol die dit moet gaan bewaken voor mij.
 
-_Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minder consistente weergaven_.s
+_Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minder consistente weergaven_.
 <div class="image-row image-row-small">
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-before-distance.png' | relative_url }}" alt="Oude statistiekweergave met afstand en duur per type">

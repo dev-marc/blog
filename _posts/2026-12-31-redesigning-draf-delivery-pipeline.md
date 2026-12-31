@@ -10,7 +10,7 @@ In mijn vorige post over [de geboorte van Draf]({{ "/2026/12/25/draf/" | relativ
 
 De features kwamen er in razendtempo in, tot op het punt dat ik zelfs een Wear OS horloge kon uitrusten met Draf. Regelmatig sporten met Draf leerde mij wat ik vond dat er eerst in moest komen doordat ik zaken echt mistte. Andersom nam ik ook al snel afscheid van features omdat ik er (achteraf dus) het nut niet van in zag (bijvoorbeeld Share Link en bepaalde Social Image varianten). 
 
-De gedeelde social image designs die het wel gehaald hebben, en een mijlpaal: mijn eerste Wear OS app.
+_Draf genereert op de telefoon "Social Images". Gebruiker kan instellen welk design, metrieken en welk deel van de route hij/zij wilt delen_
 
 <div class="image-row image-row-small">
   <figure>

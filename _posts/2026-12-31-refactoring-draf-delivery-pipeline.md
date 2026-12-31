@@ -36,7 +36,7 @@ Toch waren er twee aandachtspunten waar ik uit de vibe-coding-vibe wilde stappen
 ### Bad Vibe #1 - Inconsistente opmaak
  Waarschijnlijk ook omdat AI braaf uitvoert wat je vraagt, maar bepaalde consistentie in de opmaak niet bewust meeneemt. Ik ga nog experimenteren met een UX rol die dit moet gaan bewaken voor mij.
 
-Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minder consistente weergaven.
+_Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minder consistente weergaven_.
 
 <div class="image-row image-row-small">
   <figure>
@@ -47,7 +47,7 @@ Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minder
   </figure>
 </div>
 
-Na: dezelfde activiteitkaarten en lijnoverzicht maken nu deel uit van een consistente statistiekervaring.
+_Na: dezelfde activiteitkaarten en lijnoverzicht maken nu deel uit van een consistente statistiekervaring_.
 
 <div class="image-row image-row-small">
   <figure>

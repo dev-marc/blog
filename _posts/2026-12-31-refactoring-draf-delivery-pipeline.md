@@ -33,7 +33,7 @@ Ontzettend veel gaat goed met de [werkwijze in het Draf-repository](https://gith
 
 Toch waren er twee aandachtspunten waar ik uit de vibe-coding-vibe wilde stappen.
 
-### Inconsistente opmaak
+### Bad Vibe #1 - Inconsistente opmaak
  Waarschijnlijk ook omdat AI braaf uitvoert wat je vraagt, maar bepaalde consistentie in de opmaak niet bewust meeneemt. Ik ga nog experimenteren met een UX rol die dit moet gaan bewaken voor mij.
 
 Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minder consistente weergaven.
@@ -58,13 +58,13 @@ Na: dezelfde activiteitkaarten en lijnoverzicht maken nu deel uit van een consis
   </figure>
 </div>
 
-### De complete madness aan workflows/deployments in GitHub 
+### Bad Vibe #2 - Workflow Madness 
 
 Na een aantal versies vond ik dat ik ook een [Google Play Store](https://play.google.com/store/apps/details?id=run.draf.app) integratie wilde en toen ik hiervoor de stappen  had geïntegreerd en eens keek naar de repo, werd ik wat verdrietig. Wat een hoop workflows, wat een hoop een geskipte runs/stappen in die workflows. Wat deed iedere workflow nu eigenlijk precies en waar was hij verantwoordelijk voor? Wanneer werd hij getriggerd?
 
 De workflows zijn een resultaat van je werkwijze. Als je onvoldoende nadenkt hoe je versies bij gebruikers landen dan krijg je een wirwar van workflows en een merge naar main moet er maar voor zorgen dat alles goed komt. Op dit terrein wilde ik even uit de vibe-coding-mindset stappen.
 
-## Wat doet een build workflow?
+## Back to Basics: wat is het doel van een Build workflow?
 
 Wanneer een build workflow ook verantwoordelijk wordt voor het plaatsen van nieuwe screenshots op de Google Play Store heb je al een pijnpunt te pakken. Deze stappen zijn namelijk alleen nodig wanneer je daadwerkelijk een update in de app store wilt plaatsen. Het is dus inefficiënt, kost tijd, en het hoort niet bij een build workflow, maar bij een release workflow. AI lijkt vooral veel aan elkaar te knopen in één workflow.
 

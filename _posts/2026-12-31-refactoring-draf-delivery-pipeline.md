@@ -62,7 +62,7 @@ _Na: dezelfde activiteitkaarten en lijnoverzicht maken nu deel uit van een consi
 
 Na een aantal versies vond ik dat ik ook een [Google Play Store](https://play.google.com/store/apps/details?id=run.draf.app) integratie wilde en toen ik hiervoor de stappen  had geïntegreerd en eens keek naar de repo, werd ik wat verdrietig. Wat een hoop workflows, wat een hoop een geskipte runs/stappen in die workflows. Wat deed iedere workflow nu eigenlijk precies en waar was hij verantwoordelijk voor? Wanneer werd hij getriggerd?
 
-De workflows zijn een resultaat van je werkwijze. Als je onvoldoende nadenkt hoe je versies bij gebruikers landen dan krijg je een wirwar van workflows en een merge naar main moet er maar voor zorgen dat alles goed komt. Op dit terrein wilde ik even uit de vibe-coding-mindset stappen.
+De workflows zijn een resultaat van je werkwijze. Als je onvoldoende nadenkt hoe je versies bij gebruikers landen dan krijg je een wirwar van workflows en een merge naar main moet er maar voor zorgen dat alles goed komt. Tijd om uit de vibe-code mindset te stappen ...
 
 ## Back to Basics: wat is het doel van een Build workflow?
 

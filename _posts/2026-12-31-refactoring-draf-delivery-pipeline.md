@@ -41,11 +41,9 @@ Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minder
 <div class="image-row image-row-small">
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-before-distance.png' | relative_url }}" alt="Oude statistiekweergave met afstand en duur per type">
-    <figcaption>Afstand en duur</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-before-gear.png' | relative_url }}" alt="Oude statistiekweergave met uitrusting">
-    <figcaption>Uitrusting</figcaption>
   </figure>
 </div>
 
@@ -54,11 +52,9 @@ Na: dezelfde activiteitkaarten en lijnoverzicht maken nu deel uit van een consis
 <div class="image-row image-row-small">
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-after-gear.png' | relative_url }}" alt="Nieuwe consistente statistiekweergave met uitrusting">
-    <figcaption>Uitrusting</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-after-labels.png' | relative_url }}" alt="Nieuwe consistente statistiekweergave met labels">
-    <figcaption>Labels</figcaption>
   </figure>
 </div>
 
@@ -110,4 +106,5 @@ Toch wel vet dat je dit middels een workflow kunt realiseren. Normaal zou dit we
 Voor een volledig overzicht van alle flows die draaien verwijs ik graag naar de [workflows-sectie van de README](https://github.com/dev-marc/draf#workflows).
 
 
+Happy engineering! 👋
 

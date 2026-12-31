@@ -10,13 +10,30 @@ In mijn vorige post over [de geboorte van Draf]({{ "/2026/12/25/draf/" | relativ
 
 De features kwamen er in razendtempo in, tot op het punt dat ik zelfs een Wear OS horloge kon uitrusten met Draf. Regelmatig sporten met Draf leerde mij wat ik vond dat er eerst in moest komen doordat ik zaken echt mistte. Andersom nam ik ook al snel afscheid van features omdat ik er (achteraf dus) het nut niet van in zag (bijvoorbeeld Share Link en bepaalde Social Image varianten). 
 
+De gedeelde social image designs die het wel gehaald hebben, en een mijlpaal: mijn eerste Wear OS app.
+
+<div class="image-row">
+  <figure>
+    <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/wear-os-alpha-test.png' | relative_url }}" alt="Wear OS-scherm van Draf met een lokale hardlooproute en sessiestatistieken">
+    <figcaption>Alpha test op Wear OS</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/mtb-route-rucphen.png' | relative_url }}" alt="MTB-route rond Rucphen in de Draf-app">
+    <figcaption>MTB-route in Rucphen</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/draf-testrun-2.png' | relative_url }}" alt="Draf-testrun met een contourkaart en sessiestatistieken">
+    <figcaption>Draf-testrun #2</figcaption>
+  </figure>
+</div>
+
 ## Waar vibe coding de plank nog misslaat
 
 Ontzettend veel gaat goed met de [werkwijze in het Draf-repository](https://github.com/dev-marc/draf/blob/main/.docs/designs/development-workflow.md) die ik ook in [mijn vorige post over de AI-Native SDLC]({{ "/2026/12/25/developing-draf/" | relative_url }}) heb uitgelegd, maar gaandeweg besefte ik mij eigenlijk dat ik nu echt op het terrein van de vibecoders begeef. Ik kijk niet echt naar de Kotlin/Typescript code die eruit komt. Ik ben vooral bezig mezelf te laten grillen en de releases te testen.
 
 Waar ik mij met name aan stoorde was:
 - Inconsequente opmaak van schermen 👉 hier moest ik hard op sturen. Waarschijnlijk ook omdat AI braaf uitvoert wat je vraagt, maar bepaalde consistentie in de opmaak negeert. Ik ga nog experimenteren met een UX rol die dit moet gaan bewaken voor mij
-- De complete madness aan workflows/deployments in GitHub 👉 ook omdat ik na een aantal versies wel vond dat ik ook een Google Play Store integratie wilde. De app heeft het Android-pakket `run.draf.app` in [app.config.ts](https://github.com/dev-marc/draf/blob/main/src/app/app.config.ts).
+- De complete madness aan workflows/deployments in GitHub 👉 ook omdat ik na een aantal versies wel vond dat ik ook een [Google Play Store](https://play.google.com/store/apps/details?id=run.draf.app) integratie wilde.
 
 ## Uit de Github Actions Jungle ...
 
@@ -30,11 +47,11 @@ Wanneer een build workflow ook verantwoordelijk wordt voor het plaatsen van nieu
 
 Voor de eerste releasemodus waren testen, bouwen, signeren, uitgeven op GitHub, publiceren naar de closed test van Google Play en het plaatsen van screenshots in één workflow samengevoegd:
 
-![Eerste release workflow: pull requests en pushes naar main voeren tests uit, waarna de app wordt gebouwd, gecontroleerd en als release naar GitHub, Google Play en de projectwebsite gepubliceerd wordt.]({{ "/assets/images/refactoring-draf-delivery-pipeline/first-release-workflow.svg" | relative_url }})
+![Eerste release workflow: open pull requests en pushes naar main voeren tests uit, waarna de app wordt gebouwd, gecontroleerd en als release naar GitHub, Google Play en de projectwebsite gepubliceerd wordt.]({{ "/assets/images/refactoring-draf-delivery-pipeline/first-release-workflow.svg" | relative_url }})
 
 Daarnaast werkte ik met [environments binnen GitHub](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets#using-secrets-in-an-environment) om geen generieke repository secrets te hebben. Om eerlijk te zijn heb ik in het begin de namen aangehouden die Claude mij als suggestie gaf. Hetzelfde gold voor de workflows. Het resultaat: veel cryptische namen.
 
-De workflownamen waren niet altijd even duidelijk. De oude workflow [`publish-android-app.yml`](https://github.com/dev-marc/draf/blob/main/.github/workflows/publish-android-app.yml) bouwde en signeerde de app, maakte een GitHub-release, stuurde hem naar de closed test en publiceerde de Project Website.
+De workflownamen waren niet altijd even duidelijk. De oude workflow `publish-android-app.yml` bouwde en signeerde de app, maakte een GitHub-release, stuurde hem naar de closed test en publiceerde de Project Website.
 
 ## Opschonen begint bij je (team's) werkwijze
 
@@ -58,6 +75,8 @@ Herhaal bovenstaande stappen voor nieuwe andere features, tot dat een versie rel
 5. Build & Sign APK, Build Cloud API, Publish Play Store App & Assets, Publish Project Website, [Create GitHub Release](https://github.com/dev-marc/draf/releases)
 
 Resultaat: de nieuwe versie in de App Store met bijgewerkte screenshots en release notes (nadeel van Alpha release is dat de screenshots voor de productie uitlopen, mocht Draf ooit groot worden dan pakken we dat aan). Nieuwe screenshots en APK build op de projectwebsite. 
+
+![Overzicht van het Draf-sportplatform met de kaart, het huidige hardloopsessie, stappen, activiteiten, instellingen en de maandoverzichten.]({{ "/assets/images/refactoring-draf-delivery-pipeline/draf-app-overview.png" | relative_url }})
 
 Toch wel vet dat je dit middels een workflow kunt realiseren. Normaal zou dit werk van meerdere mensen zijn (oei, voel me een 'claudezak').
 

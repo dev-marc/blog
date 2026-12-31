@@ -20,7 +20,7 @@
   </g>
 
   <g fill="#d6d6d6" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle">
-    <text x="130" y="100">Pull request</text>
+    <text x="130" y="100">Open pull request</text>
     <text x="130" y="210">Push naar main</text>
     <text x="370" y="155">Test app</text>
     <text x="610" y="155">Bouw APK/AAB</text>
@@ -29,7 +29,6 @@
     <text x="850" y="155">Controle eigen</text>
     <text x="850" y="181">code</text>
     <text x="850" y="240">GitHub Release</text>
-    <text x="850" y="266">v1.4.2</text>
   </g>
 
   <g fill="none" stroke="#9aa0a6" stroke-width="3" marker-end="url(#arrow)">

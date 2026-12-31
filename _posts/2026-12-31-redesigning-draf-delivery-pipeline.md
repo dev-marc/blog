@@ -27,7 +27,7 @@ _Draf genereert op de telefoon "Social Images". De gebruiker kan instellen welk 
   </figure>
 </div>
 
-## Waar vibe coding de plank nog misslaat
+## Waar mijn vibe conding mis gaat ...
 
 Ontzettend veel gaat goed met de [werkwijze die ik hanteer in de Draf-repository](https://github.com/dev-marc/draf/blob/main/.docs/designs/development-workflow.md) die ik ook in [mijn vorige post over de AI-Native SDLC]({{ "/2026/12/25/developing-draf/" | relative_url }}) heb uitgelegd, maar gaandeweg besefte ik eigenlijk dat ik me nu echt op het terrein van de vibecoders begeef. Ik kijk niet echt naar de Kotlin-/TypeScript-code die eruit komt. Ik ben vooral bezig mezelf te laten grillen en de releases te testen.
 

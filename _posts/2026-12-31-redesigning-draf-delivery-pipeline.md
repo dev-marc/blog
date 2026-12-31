@@ -59,6 +59,9 @@ _Na: de lijsten met uitrusting en labels zijn op dezelfde manier opgebouwd_.
 
 Na een aantal versies vond ik dat ik ook een [Google Play Store](https://play.google.com/store/apps/details?id=run.draf.app)-integratie wilde en toen ik hiervoor de stappen had geïntegreerd en eens keek naar de repo, werd ik wat verdrietig. Wat een hoop workflows, wat een hoop geskipte runs/stappen in die workflows. Wat deed iedere workflow nu eigenlijk precies en waar was hij verantwoordelijk voor? Wanneer werd hij getriggerd?
 
+![GitHub Actions-run van Publish Android App voor een pull request, waarin de jobs voor codescan, release, closed test, website en opruimen zijn geskipt]({{ "/assets/images/refactoring-draf-delivery-pipeline/workflow-skipped-jobs.png" | relative_url }})
+_Voorbeeld van workflow met veel geskipte steps._
+
 De workflows zijn een resultaat van je werkwijze. Als je onvoldoende nadenkt over hoe je versies bij gebruikers landen, dan krijg je een wirwar van workflows en een merge naar main moet er maar voor zorgen dat alles goed komt. Tijd om uit de vibecodingmindset te stappen ...
 
 ## Back to Basics: wat is het doel van een Buildworkflow?

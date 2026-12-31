@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title description">
+  <title id="title">Eerste release workflow</title>
+  <desc id="description">Pull requests en pushes naar main voeren app tests uit. Daarna worden APK en AAB gebouwd en gecontroleerd op packages en eigen code. Vervolgens wordt een GitHub release gemaakt, gepubliceerd naar de closed test in Google Play, de projectwebsite en gebruikt om oude releases op te schonen.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9aa0a6"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="560" rx="18" fill="#16181b"/>
+
+  <g fill="#1f2328" stroke="#30343a" stroke-width="2">
+    <rect x="40" y="70" width="180" height="70" rx="10"/>
+    <rect x="40" y="180" width="180" height="70" rx="10"/>
+    <rect x="280" y="125" width="180" height="70" rx="10"/>
+    <rect x="520" y="125" width="180" height="70" rx="10"/>
+    <rect x="760" y="40" width="180" height="70" rx="10"/>
+    <rect x="760" y="125" width="180" height="70" rx="10"/>
+    <rect x="760" y="210" width="180" height="70" rx="10"/>
+  </g>
+
+  <g fill="#d6d6d6" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle">
+    <text x="130" y="100">Pull request</text>
+    <text x="130" y="210">Push naar main</text>
+    <text x="370" y="155">Test app</text>
+    <text x="610" y="155">Bouw APK/AAB</text>
+    <text x="850" y="70">Controle</text>
+    <text x="850" y="96">packages</text>
+    <text x="850" y="155">Controle eigen</text>
+    <text x="850" y="181">code</text>
+    <text x="850" y="240">GitHub Release</text>
+    <text x="850" y="266">v1.4.2</text>
+  </g>
+
+  <g fill="none" stroke="#9aa0a6" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M220 105 H250 Q260 105 260 115 V145 Q260 155 270 155 H280"/>
+    <path d="M220 215 H250 Q260 215 260 205 V175 Q260 165 270 165 H280"/>
+    <path d="M460 160 H520"/>
+    <path d="M700 160 H730 Q740 160 740 150 V85 Q740 75 750 75 H760"/>
+    <path d="M700 160 H730 Q740 160 740 150 V150 Q740 160 750 160 H760"/>
+    <path d="M700 160 H730 Q740 160 740 170 V235 Q740 245 750 245 H760"/>
+  </g>
+
+  <g fill="#1f2328" stroke="#30343a" stroke-width="2">
+    <rect x="40" y="350" width="300" height="70" rx="10"/>
+    <rect x="380" y="350" width="300" height="70" rx="10"/>
+    <rect x="720" y="350" width="300" height="70" rx="10"/>
+  </g>
+
+  <g fill="#d6d6d6" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle">
+    <text x="190" y="380">Closed test</text>
+    <text x="190" y="406">Google Play</text>
+    <text x="530" y="380">Project Website</text>
+    <text x="530" y="406">draf.run</text>
+    <text x="870" y="380">Oude releases</text>
+    <text x="870" y="406">opschonen</text>
+  </g>
+
+  <g fill="none" stroke="#9aa0a6" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M850 280 V310 Q850 320 840 320 H200 Q190 320 190 330 V350"/>
+    <path d="M850 280 V310 Q850 320 840 320 H540 Q530 320 530 330 V350"/>
+    <path d="M850 280 V310 Q850 320 860 320 H870 Q880 320 880 330 V350"/>
+  </g>
+
+  <g fill="#9aa0a6" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle">
+    <text x="600" y="520">De package- en securitycontroles leveren inputs voor de GitHub Release.</text>
+  </g>
+</svg>

@@ -6,7 +6,7 @@ tags: [ci, cd, claude, github actions, google play store]
 description: "Optimaliseren en ontwerpen van de delivery pipeline van Draf."
 ---
 
-In mijn vorige post over [de geboorte van Draf]({{ "/2026/12/25/draf/" | relative_url }}) schreef ik over de eerste versie van de app. Wanneer ik mezelf stort op een hobby project dan krijg ik er geen genoeg van, maar waar ik niet goed in ben is vooraf **alles** bedenken wat ik wil. Ik werk bijna persoonlijke sprints van een dagdeel, waarbij na ieder dagdeel er een versie staat waar ik van zou weg kunnen lopen. Geen half-werk, maar zeker ook niet optimaal (qua tokens & tijd). 
+In mijn vorige post over [de geboorte van Draf]({{ "/2026/12/25/draf/" | relative_url }}) schreef ik over de eerste versie van de app. Wanneer ik mezelf stort op een hobby project dan krijg ik er geen genoeg van, maar waar ik niet goed in ben is vooraf **alles** bedenken wat ik wil. Ik werk bijna persoonlijke sprints van een dagdeel, waarbij na ieder dagdeel er een versie staat waar ik van zou kunnen weglopen (ofwel, het is een volwaardige versie). Geen half-werk, maar zeker ook niet optimaal (qua tokens & tijd). 
 
 De features kwamen er in razendtempo in, tot op het punt dat ik zelfs een Wear OS horloge kon uitrusten met Draf. Regelmatig sporten met Draf leerde mij wat ik vond dat er eerst in moest komen doordat ik zaken echt mistte. Andersom nam ik ook al snel afscheid van features omdat ik er (achteraf dus) het nut niet van in zag (bijvoorbeeld Share Link en bepaalde Social Image varianten). 
 
@@ -30,19 +30,7 @@ Wanneer een build workflow ook verantwoordelijk wordt voor het plaatsen van nieu
 
 Voor de eerste releasemodus waren testen, bouwen, signeren, uitgeven op GitHub, publiceren naar de closed test van Google Play en het plaatsen van screenshots in één workflow samengevoegd:
 
-```mermaid
-flowchart LR
-    PR["Pull request"] --> TEST["Test app"]
-    MAIN["Push naar main"] --> TEST
-    TEST --> BUILD["Bouw APK/AAB"]
-    BUILD --> PACKAGES["Controle packages"]
-    BUILD --> SECURITY["Controle eigen code"]
-    PACKAGES --> RELEASE["GitHub Release"]
-    SECURITY --> RELEASE
-    RELEASE --> STORE["Closed test in Google Play"]
-    RELEASE --> SITE["Project Website"]
-    RELEASE --> CLEAN["Oude releases opschonen"]
-```
+![Eerste release workflow: pull requests en pushes naar main voeren tests uit, waarna de app wordt gebouwd, gecontroleerd en als release naar GitHub, Google Play en de projectwebsite gepubliceerd wordt.]({{ "/assets/images/refactoring-draf-delivery-pipeline/first-release-workflow.svg" | relative_url }})
 
 Daarnaast werkte ik met [environments binnen GitHub](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets#using-secrets-in-an-environment) om geen generieke repository secrets te hebben. Om eerlijk te zijn heb ik in het begin de namen aangehouden die Claude mij als suggestie gaf. Hetzelfde gold voor de workflows. Het resultaat: veel cryptische namen.
 

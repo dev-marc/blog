@@ -31,8 +31,10 @@ De gedeelde social image designs die het wel gehaald hebben, en een mijlpaal: mi
 
 Ontzettend veel gaat goed met de [werkwijze in het Draf-repository](https://github.com/dev-marc/draf/blob/main/.docs/designs/development-workflow.md) die ik ook in [mijn vorige post over de AI-Native SDLC]({{ "/2026/12/25/developing-draf/" | relative_url }}) heb uitgelegd, maar gaandeweg besefte ik mij eigenlijk dat ik nu echt op het terrein van de vibecoders begeef. Ik kijk niet echt naar de Kotlin/Typescript code die eruit komt. Ik ben vooral bezig mezelf te laten grillen en de releases te testen.
 
-Waar ik mij met name aan stoorde was:
-- Inconsequente opmaak van schermen 👉 hier moest ik hard op sturen. Waarschijnlijk ook omdat AI braaf uitvoert wat je vraagt, maar bepaalde consistentie in de opmaak negeert. Ik ga nog experimenteren met een UX rol die dit moet gaan bewaken voor mij.
+Toch waren er twee aandachtspunten waar ik uit de vibe-coding-vibe wilde stappen.
+
+### Inconsistente opmaak
+ Waarschijnlijk ook omdat AI braaf uitvoert wat je vraagt, maar bepaalde consistentie in de opmaak niet bewust meeneemt. Ik ga nog experimenteren met een UX rol die dit moet gaan bewaken voor mij.
 
 Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minder consistente weergaven.
 
@@ -60,11 +62,9 @@ Na: dezelfde activiteitkaarten en lijnoverzicht maken nu deel uit van een consis
   </figure>
 </div>
 
-- De complete madness aan workflows/deployments in GitHub 👉 ook omdat ik na een aantal versies wel vond dat ik ook een [Google Play Store](https://play.google.com/store/apps/details?id=run.draf.app) integratie wilde.
+### De complete madness aan workflows/deployments in GitHub 
 
-## Uit de Github Actions Jungle ...
-
-Toen ik de Google Play Store stappen had geintegreerd en eens keek naar de repo, werd ik wat verdrietig. Wat een hoop workflows, wat een hoop een geskipte runs/stappen in die workflows. Wat deed iedere workflow nu eigenlijk precies en waar was hij verantwoordelijk voor? Wanneer werd hij getriggerd?
+Na een aantal versies vond ik dat ik ook een [Google Play Store](https://play.google.com/store/apps/details?id=run.draf.app) integratie wilde en toen ik hiervoor de stappen  had geïntegreerd en eens keek naar de repo, werd ik wat verdrietig. Wat een hoop workflows, wat een hoop een geskipte runs/stappen in die workflows. Wat deed iedere workflow nu eigenlijk precies en waar was hij verantwoordelijk voor? Wanneer werd hij getriggerd?
 
 De workflows zijn een resultaat van je werkwijze. Als je onvoldoende nadenkt hoe je versies bij gebruikers landen dan krijg je een wirwar van workflows en een merge naar main moet er maar voor zorgen dat alles goed komt. Op dit terrein wilde ik even uit de vibe-coding-mindset stappen.
 

@@ -36,8 +36,7 @@ Toch waren er twee aandachtspunten waarbij ik uit de vibe-coding-vibe wilde stap
 ### Bad Vibe #1 - Inconsistente opmaak
 Hier moest ik hard op sturen. Waarschijnlijk ook omdat AI braaf uitvoert wat je vraagt, maar bepaalde consistentie in de opmaak niet bewust meeneemt. Ik ga nog experimenteren met een UX-rol die dit moet gaan bewaken voor mij.
 
-_Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minder consistente weergaven_.
-
+_Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minder consistente weergaven_.s
 <div class="image-row image-row-small">
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-before-distance.png' | relative_url }}" alt="Oude statistiekweergave met afstand en duur per type">
@@ -46,9 +45,7 @@ _Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minde
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-before-gear.png' | relative_url }}" alt="Oude statistiekweergave met uitrusting">
   </figure>
 </div>
-
 _Na: de lijsten met uitrusting en labels zijn op dezelfde manier opgebouwd_.
-
 <div class="image-row image-row-small">
   <figure>
     <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-after-gear.png' | relative_url }}" alt="Nieuwe consistente statistiekweergave met uitrusting">

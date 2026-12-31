@@ -148,11 +148,12 @@ table {
   justify-content: center;
 
   figure {
-    flex: 0 1 220px;
+    flex: 0 1 280px;
+    text-align: center;
   }
 
   img {
-    height: 220px;
+    height: 280px;
     object-fit: contain;
   }
 }

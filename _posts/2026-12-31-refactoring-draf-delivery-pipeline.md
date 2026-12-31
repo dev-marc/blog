@@ -32,7 +32,34 @@ De gedeelde social image designs die het wel gehaald hebben, en een mijlpaal: mi
 Ontzettend veel gaat goed met de [werkwijze in het Draf-repository](https://github.com/dev-marc/draf/blob/main/.docs/designs/development-workflow.md) die ik ook in [mijn vorige post over de AI-Native SDLC]({{ "/2026/12/25/developing-draf/" | relative_url }}) heb uitgelegd, maar gaandeweg besefte ik mij eigenlijk dat ik nu echt op het terrein van de vibecoders begeef. Ik kijk niet echt naar de Kotlin/Typescript code die eruit komt. Ik ben vooral bezig mezelf te laten grillen en de releases te testen.
 
 Waar ik mij met name aan stoorde was:
-- Inconsequente opmaak van schermen 👉 hier moest ik hard op sturen. Waarschijnlijk ook omdat AI braaf uitvoert wat je vraagt, maar bepaalde consistentie in de opmaak negeert. Ik ga nog experimenteren met een UX rol die dit moet gaan bewaken voor mij
+- Inconsequente opmaak van schermen 👉 hier moest ik hard op sturen. Waarschijnlijk ook omdat AI braaf uitvoert wat je vraagt, maar bepaalde consistentie in de opmaak negeert. Ik ga nog experimenteren met een UX rol die dit moet gaan bewaken voor mij.
+
+Voor: de oorspronkelijke statistieken waren opgedeeld in verschillende en minder consistente weergaven.
+
+<div class="image-row image-row-small">
+  <figure>
+    <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-before-distance.png' | relative_url }}" alt="Oude statistiekweergave met afstand en duur per type">
+    <figcaption>Afstand en duur</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-before-gear.png' | relative_url }}" alt="Oude statistiekweergave met uitrusting">
+    <figcaption>Uitrusting</figcaption>
+  </figure>
+</div>
+
+Na: dezelfde activiteitkaarten en lijnoverzicht maken nu deel uit van een consistente statistiekervaring.
+
+<div class="image-row image-row-small">
+  <figure>
+    <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-after-gear.png' | relative_url }}" alt="Nieuwe consistente statistiekweergave met uitrusting">
+    <figcaption>Uitrusting</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/refactoring-draf-delivery-pipeline/statistics-after-labels.png' | relative_url }}" alt="Nieuwe consistente statistiekweergave met labels">
+    <figcaption>Labels</figcaption>
+  </figure>
+</div>
+
 - De complete madness aan workflows/deployments in GitHub 👉 ook omdat ik na een aantal versies wel vond dat ik ook een [Google Play Store](https://play.google.com/store/apps/details?id=run.draf.app) integratie wilde.
 
 ## Uit de Github Actions Jungle ...

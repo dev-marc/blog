@@ -98,6 +98,7 @@ Herhaal bovenstaande stappen voor nieuwe andere features, tot dat een versie rel
 Resultaat: de nieuwe versie in de App Store met bijgewerkte screenshots en release notes (nadeel van Alpha release is dat de screenshots voor de productie uitlopen, mocht Draf ooit groot worden dan pakken we dat aan). Nieuwe screenshots en APK build op de projectwebsite. 
 
 ![Overzicht van het Draf-sportplatform met de kaart, het huidige hardloopsessie, stappen, activiteiten, instellingen en de maandoverzichten.]({{ "/assets/images/refactoring-draf-delivery-pipeline/draf-app-overview.png" | relative_url }})
+_Automatisch gegeneerde screenshots voor de Play Store_
 
 Toch wel vet dat je dit middels een workflow kunt realiseren. Normaal zou dit werk van meerdere mensen zijn (oei, voel me een 'claudezak').
 

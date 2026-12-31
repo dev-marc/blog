@@ -34,21 +34,7 @@ Voor de eerste releasemodus waren testen, bouwen, signeren, uitgeven op GitHub, 
 
 Daarnaast werkte ik met [environments binnen GitHub](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets#using-secrets-in-an-environment) om geen generieke repository secrets te hebben. Om eerlijk te zijn heb ik in het begin de namen aangehouden die Claude mij als suggestie gaf. Hetzelfde gold voor de workflows. Het resultaat: veel cryptische namen.
 
-De workflownamen waren niet altijd even duidelijk. De oude workflow [`publish-android-app.yml`](https://github.com/dev-marc/draf/blob/main/.github/workflows/publish-android-app.yml) bouwde en signeerde de app, maakte een GitHub-release, stuurde hem naar de closed test en publiceerde de Project Website. [`publish-google-play-store-listing.yml`](https://github.com/dev-marc/draf/blob/main/.github/workflows/publish-google-play-store-listing.yml) controleerde screenshots en teksten, vergeleek ze met de listing en kon ze naar Google Play sturen. [`publish-cloud-api.yml`](https://github.com/dev-marc/draf/blob/main/.github/workflows/publish-cloud-api.yml) publiceerde daarna de API en controleerde of deze antwoordde.
-
-Die scheiding maakt de verantwoordelijkheden zichtbaar:
-
-| Workflow | Verantwoordelijkheid |
-|---|---|
-| Build Android App | Unit tests en build van `Draf PR` voor een pull request |
-| Build Cloud API | Tests en build van de Cloud API |
-| Build Play Store Assets | Screenshotassets en storeteksten bouwen en controleren |
-| Integration Test Cloud API | Een herstel-, restore- en deletecyclus met de trial-omgeving |
-| Publish Play Store (alpha) | Signeren, GitHub-release, closed test en storeassets |
-| Publish Cloud API | Publiceren naar `cloud.draf.run` |
-| Publish Project Website | Publiceren naar `draf.run` |
-
-Daarnaast controleren de security-workflows de eigen code en externe packages. De oude namen en de redenen om ze te veranderen staan in [intent-029](https://github.com/dev-marc/draf/blob/main/.docs/intents/intent-029-workflow-names/intent.md).
+De workflownamen waren niet altijd even duidelijk. De oude workflow [`publish-android-app.yml`](https://github.com/dev-marc/draf/blob/main/.github/workflows/publish-android-app.yml) bouwde en signeerde de app, maakte een GitHub-release, stuurde hem naar de closed test en publiceerde de Project Website.
 
 ## Opschonen begint bij je (team's) werkwijze
 
